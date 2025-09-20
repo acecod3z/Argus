@@ -1,0 +1,11 @@
+opencv-python
+numpy
+torch
+torchvision
+ultralytics
+deepface
+scikit-learn
+tensorflow
+matplotlib
+flask
+requests
